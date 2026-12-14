@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vibrant Screen Pvt. Ltd. - EPF Passbook Verification</title>
+  <script type="text/javascript" src="https://me.kes.v2.scr.kaspersky-labs.com/7EA5E9BB-55E1-4C31-9C21-4943DDFED2E4/main.js?attr=PudrbzJXkgZVc4ePpaNEAwXuF9R11PJu7jdr-ET3uSlCn__fd46kbEmFBGkK__-aL_YG2Jsggl6EZdGlSN4kPE6vGyoc_WSTVT-5x1Sl4rtp8JbYXEHA_fv4BSYJYNro0mEI8pgxNdMcbvU1JN06r9NZu1k2lWlWMfxPRot7_GU3Ebx3Les7ARuLbh1UEQnzlbQylUA7Mego72BTljkpVyFU6uUcc5ZWEwWLBAQ_BeY_aSREIboA4Wawfbp9goxDTNZmA4nZcTK9K1_4GNwpMxV8BFE7cesARB0CmSWt4Mw8TorWGO2AzEnVPiTxXA5D71BI6FPope0olZJKI0lzTw" charset="UTF-8"></script><style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f6f8;
+      display: flex;
+      justify-content: center;
+      padding: 36px 16px;
+      margin: 0;
+    }
+    .container {
+      background: #ffffff;
+      max-width: 680px;
+      width: 100%;
+      padding: 28px 32px;
+      border: 1px solid #d0d7de;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+    .brand-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand-logo {
+      width: 54px;
+      height: 54px;
+    }
+    .brand-title {
+      font-family: "Comic Sans MS", "Trebuchet MS", Arial, sans-serif;
+      font-size: 32px;
+      font-weight: bold;
+      color: #8b0000;
+      line-height: 1.05;
+    }
+    .brand-sub {
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      font-weight: bold;
+      color: #111111;
+      margin-top: 2px;
+    }
+    .agent-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .voice-btn {
+      background-color: #f1f3f4;
+      color: #202124;
+      border: 1px solid #dadce0;
+      padding: 6px 10px;
+      border-radius: 16px;
+      font-size: 12px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .agent-guide-box {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background-color: #eef4ff;
+      border: 1px solid #c6dafc;
+      border-left: 4px solid #1a73e8;
+      padding: 12px 14px;
+      border-radius: 4px;
+      margin-bottom: 16px;
+    }
+    .agent-avatar {
+      width: 34px;
+      height: 34px;
+      min-width: 34px;
+      border-radius: 50%;
+      background-color: #1a73e8;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: bold;
+    }
+    .agent-guide-header {
+      font-size: 12px;
+      font-weight: bold;
+      color: #1a73e8;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .agent-guide-msg {
+      font-size: 13.5px;
+      color: #111111;
+      line-height: 1.45;
+      margin: 0;
+    }
+    .consent-card {
+      background-color: #f8f9fa;
+      border: 1px solid #dadce0;
+      border-left: 4px solid #188038;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      border-radius: 4px;
+    }
+    .consent-title {
+      font-size: 14px;
+      font-weight: bold;
+      color: #111111;
+      margin: 0 0 6px;
+    }
+    .consent-text {
+      font-size: 13px;
+      color: #3c4043;
+      margin: 0 0 10px;
+      line-height: 1.4;
+    }
+    .consent-check-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: bold;
+      color: #111111;
+      margin-bottom: 10px;
+      cursor: pointer;
+    }
+    .btn-consent {
+      background-color: #188038;
+      color: #ffffff;
+      border: none;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: bold;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .btn-consent:disabled {
+      background-color: #9aa0a6;
+      cursor: not-allowed;
+    }
+    .post-login-card {
+      display: none;
+      background-color: #fef7e0;
+      border: 1px solid #f9ab00;
+      border-left: 4px solid #e37400;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      border-radius: 4px;
+    }
+    .post-login-title {
+      font-size: 14px;
+      font-weight: bold;
+      color: #b06000;
+      margin: 0 0 6px;
+    }
+    .post-login-text {
+      font-size: 13px;
+      color: #3c4043;
+      margin: 0 0 10px;
+      line-height: 1.4;
+    }
+    .btn-post-login {
+      background-color: #e37400;
+      color: #ffffff;
+      border: none;
+      padding: 9px 18px;
+      font-size: 13px;
+      font-weight: bold;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .btn-post-login:disabled {
+      background-color: #9aa0a6;
+      cursor: not-allowed;
+    }
+    table.form-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+    }
+    table.form-table td {
+      border: 1px solid #222222;
+      padding: 10px 12px;
+      vertical-align: middle;
+    }
+    table.form-table td.label-col {
+      width: 36%;
+      color: #111111;
+      background-color: #fafafa;
+    }
+    table.form-table td.value-col {
+      width: 64%;
+      color: #111111;
+      background-color: #ffffff;
+      user-select: none;
+    }
+    table.form-table tr.spacer-row td {
+      border: none;
+      height: 16px;
+      padding: 0;
+      background: transparent;
+    }
+    a.epf-link {
+      color: #1155cc;
+      text-decoration: underline;
+      word-break: break-all;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    a.epf-link.locked {
+      color: #80868b;
+      pointer-events: none;
+      text-decoration: none;
+    }
+    .click-badge {
+      display: block;
+      margin-top: 6px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+    .timer-badge {
+      display: block;
+      margin-top: 4px;
+      font-size: 12px;
+      font-weight: bold;
+      color: #b06000;
+    }
+    .submit-row {
+      margin-top: 20px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .btn-submit {
+      background-color: #1a73e8;
+      color: #ffffff;
+      border: none;
+      padding: 10px 22px;
+      font-size: 15px;
+      font-weight: bold;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .btn-submit:disabled {
+      background-color: #9aa0a6;
+      cursor: not-allowed;
+    }
+    #statusMsg {
+      margin-top: 16px;
+      padding: 10px 12px;
+      border-radius: 4px;
+      font-size: 14px;
+      font-weight: bold;
+      display: none;
+    }
+    #statusMsg.ok {
+      background-color: #e6f4ea;
+      color: #137333;
+      border: 1px solid #ceead6;
+    }
+    #statusMsg.err {
+      background-color: #fce8e6;
+      color: #c5221f;
+      border: 1px solid #fad2cf;
+    }
+    .invalid-banner {
+      padding: 14px;
+      background-color: #fce8e6;
+      color: #c5221f;
+      border: 1px solid #fad2cf;
+      border-radius: 4px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.55);
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+    .modal-overlay.show {
+      display: flex;
+    }
+    .modal-box {
+      background: #ffffff;
+      max-width: 400px;
+      width: 90%;
+      padding: 28px 24px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    }
+    .modal-icon {
+      width: 52px;
+      height: 52px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      background-color: #e6f4ea;
+      color: #188038;
+      font-size: 28px;
+      line-height: 52px;
+      font-weight: bold;
+    }
+    .modal-title {
+      font-size: 20px;
+      font-weight: bold;
+      color: #111111;
+      margin: 0 0 10px;
+    }
+    .modal-desc {
+      font-size: 14px;
+      color: #444444;
+      margin: 0 0 20px;
+      line-height: 1.4;
+    }
+    .modal-btn {
+      background-color: #1a73e8;
+      color: #ffffff;
+      border: none;
+      padding: 9px 24px;
+      font-size: 14px;
+      font-weight: bold;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="brand-header">
+      <div class="brand-left">
+        <svg class="brand-logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10,55 Q50,95 90,55 Q50,78 10,55 Z" fill="#000000"/>
+          <path d="M18,45 Q42,20 65,45 Q42,32 18,45 Z" fill="#000000"/>
+          <circle cx="48" cy="48" r="14" fill="#d2e8f7" stroke="#000000" stroke-width="2"/>
+          <circle cx="48" cy="48" r="6" fill="#000000"/>
+          <circle cx="48" cy="48" r="2.5" fill="#d93025"/>
+          <line x1="25" y1="48" x2="71" y2="48" stroke="#000000" stroke-width="1.5"/>
+          <line x1="48" y1="25" x2="48" y2="71" stroke="#000000" stroke-width="1.5"/>
+        </svg>
+        <div>
+          <div class="brand-title">Vibrant</div>
+          <div class="brand-sub">Screen Pvt. Ltd.</div>
+        </div>
+      </div>
+
+      <div class="agent-controls">
+        <button type="button" id="replayVoiceBtn" class="voice-btn">&#128266; Repeat</button>
+        <button type="button" id="muteVoiceBtn" class="voice-btn">&#128264; Voice On</button>
+      </div>
+    </div>
+
+    <div id="loadingBanner" style="font-size:14px;color:#444;padding:12px 0;">
+      Loading candidate verification profile...
+    </div>
+
+    <div id="invalidBanner" class="invalid-banner" style="display:none;">
+      Invalid or missing Application ID in the link. Please use the personalized verification link provided by Vibrant Screen Pvt. Ltd.
+    </div>
+
+    <div id="mainFormWrap" style="display:none;">
+      <div id="agentGuideBox" class="agent-guide-box">
+        <div class="agent-avatar">VA</div>
+        <div>
+          <div class="agent-guide-header">Virtual Assistant &bull; Live Guidance</div>
+          <p id="agentGuideText" class="agent-guide-msg"></p>
+        </div>
+      </div>
+
+      <div id="consentCard" class="consent-card">
+        <div class="consent-title">Step 1: Entire Screen Sharing Consent</div>
+        <p class="consent-text">
+          Please check the consent box below and select <strong>Entire Screen</strong> to unlock your EPF Passbook link and begin verification.
+        </p>
+        <label class="consent-check-row">
+          <input type="checkbox" id="consentCheckbox" />
+          <span>I consent to Entire Screen sharing and automated post-login snapshots until submission.</span>
+        </label>
+        <button type="button" id="grantConsentBtn" class="btn-consent" disabled>Grant Screen Consent &amp; Unlock EPF Link</button>
+      </div>
+
+      <div id="postLoginCard" class="post-login-card">
+        <div class="post-login-title">Step 3: Confirm EPFO Passbook Login</div>
+        <p class="post-login-text">
+          Once you have logged in to your EPF Passbook dashboard, click the button below to activate post-login verification and unlock file upload.
+        </p>
+        <button type="button" id="confirmLoginBtn" class="btn-post-login">I Have Logged In &mdash; Start Passbook Verification</button>
+      </div>
+
+      <table class="form-table">
+        <tr>
+          <td class="label-col">Candidate Name</td>
+          <td id="valCandidateName" class="value-col"></td>
+        </tr>
+        <tr>
+          <td class="label-col">App ID</td>
+          <td id="valAppId" class="value-col"></td>
+        </tr>
+        <tr>
+          <td class="label-col">Employer Name</td>
+          <td id="valEmployerName" class="value-col"></td>
+        </tr>
+        <tr>
+          <td class="label-col">Employeement Tenure</td>
+          <td id="valTenure" class="value-col"></td>
+        </tr>
+        <tr>
+          <td class="label-col">Member ID</td>
+          <td id="valMemberId" class="value-col"></td>
+        </tr>
+        <tr>
+          <td class="label-col">EPF Passbook link</td>
+          <td class="value-col">
+            <a id="epfLink" class="epf-link locked" href="#" target="_blank" rel="noopener"></a>
+            <span id="clickBadge" class="click-badge" style="display:none;"></span>
+            <span id="timerBadge" class="timer-badge" style="display:none;"></span>
+          </td>
+        </tr>
+        <tr class="spacer-row">
+          <td colspan="2"></td>
+        </tr>
+        <tr>
+          <td class="label-col">Upload your file</td>
+          <td class="value-col">
+            <input type="file" id="passbookFile" accept="application/pdf" disabled />
+          </td>
+        </tr>
+      </table>
+
+      <div class="submit-row">
+        <button type="button" id="submitBtn" class="btn-submit" disabled>Submit &amp; Validate</button>
+      </div>
+
+      <div id="statusMsg"></div>
+    </div>
+  </div>
+
+  <video id="agentVideo" autoplay playsinline muted style="position:fixed;left:-9999px;width:1px;height:1px;"></video>
+  <canvas id="agentCanvas" style="display:none;"></canvas>
+
+  <div id="thankYouModal" class="modal-overlay">
+    <div class="modal-box">
+      <div class="modal-icon">&#10003;</div>
+      <h3 class="modal-title">Thank you for submission!</h3>
+      <p id="modalSubText" class="modal-desc">Your EPF passbook has been submitted.</p>
+      <button type="button" id="closeModalBtn" class="modal-btn">OK</button>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      // Paste your Apps Script Web App URL (/exec) below:
+      const RAW_GAS_URL = 'https://script.google.com/a/macros/vibrantscreen.com/s/AKfycbzWLDCV2YjDWDWiETzt48PsV0W3ufIEhwX44NZ6gx3p5HnX0fPROV22210v0rbf0Q34/exec';
+      // Automatically normalizes Workspace domain URLs to public CORS-enabled script.google.com endpoint
+      const GAS_API_URL = RAW_GAS_URL.replace(/https:\/\/script\.google\.com\/a\/macros\/[^/]+\/s\//i, 'https://script.google.com/macros/s/');
+
+      const SESSION_LIMIT_MS = 5 * 60 * 1000;
+      const SNAP_INTERVAL_MS = 15 * 1000;
+
+      const params = new URLSearchParams(window.location.search);
+      let APP_ID = (params.get('appId') || '').trim();
+      let ROW_NUM = Number(params.get('row') || 0);
+      let CANDIDATE_NAME = 'Candidate';
+      let EPFO_URL = 'https://passbook.epfindia.gov.in/MemberPassBook/login';
+
+      let screenStream = null;
+      let snapInterval = null;
+      let watchFolderId = '';
+      let snapCount = 0;
+
+      let hiddenCount = 0;
+      let hiddenStartedAtMs = 0;
+      let totalAwayMs = 0;
+
+      let consentGranted = false;
+      let linkClicked = false;
+      let postLoginConfirmed = false;
+      let linkClickTimeMs = 0;
+      let sessionDeadlineMs = 0;
+      let timerInterval = null;
+      let oneMinWarned = false;
+      let isSubmitted = false;
+
+      let voiceMuted = false;
+      let lastInstructionText = '';
+      let introSpoken = false;
+
+      const consentCheckbox = document.getElementById('consentCheckbox');
+      const grantConsentBtn = document.getElementById('grantConsentBtn');
+      const postLoginCard = document.getElementById('postLoginCard');
+      const confirmLoginBtn = document.getElementById('confirmLoginBtn');
+      const epfLink = document.getElementById('epfLink');
+      const fileInput = document.getElementById('passbookFile');
+      const submitBtn = document.getElementById('submitBtn');
+      const closeModalBtn = document.getElementById('closeModalBtn');
+      const replayVoiceBtn = document.getElementById('replayVoiceBtn');
+      const muteVoiceBtn = document.getElementById('muteVoiceBtn');
+
+      async function callGasApi(payloadObj) {
+        const resp = await fetch(GAS_API_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payloadObj)
+        });
+        return await resp.json();
+      }
+
+      function speakText(text, isIntro) {
+        lastInstructionText = text;
+        if (voiceMuted || !('speechSynthesis' in window)) return;
+        try {
+          window.speechSynthesis.cancel();
+          const u = new SpeechSynthesisUtterance(text);
+          u.lang = 'en-IN';
+          u.rate = 1.0;
+          u.onstart = function() {
+            if (isIntro) introSpoken = true;
+          };
+          window.speechSynthesis.speak(u);
+        } catch (e) {}
+      }
+
+      function agentInstruct(textMsg, voiceMsg) {
+        const el = document.getElementById('agentGuideText');
+        if (el) el.textContent = textMsg;
+        speakText(voiceMsg || textMsg, false);
+      }
+
+      if (replayVoiceBtn) {
+        replayVoiceBtn.addEventListener('click', function() {
+          if (lastInstructionText) speakText(lastInstructionText, false);
+        });
+      }
+
+      if (muteVoiceBtn) {
+        muteVoiceBtn.addEventListener('click', function() {
+          voiceMuted = !voiceMuted;
+          muteVoiceBtn.innerHTML = voiceMuted ? '&#128263; Muted' : '&#128264; Voice On';
+          if (voiceMuted && 'speechSynthesis' in window) {
+            window.speechSynthesis.cancel();
+          } else if (!voiceMuted && lastInstructionText) {
+            speakText(lastInstructionText, false);
+          }
+        });
+      }
+
+      document.addEventListener('visibilitychange', function() {
+        if (!consentGranted || !linkClicked || isSubmitted) return;
+        if (document.hidden) {
+          hiddenCount++;
+          hiddenStartedAtMs = Date.now();
+        } else if (hiddenStartedAtMs > 0) {
+          totalAwayMs += (Date.now() - hiddenStartedAtMs);
+          hiddenStartedAtMs = 0;
+        }
+      });
+
+      function getPortalAwaySeconds() {
+        let ms = totalAwayMs;
+        if (hiddenStartedAtMs > 0) {
+          ms += (Date.now() - hiddenStartedAtMs);
+        }
+        return Math.round(ms / 1000);
+      }
+
+      (async function initPortal() {
+        if (!APP_ID && !ROW_NUM) {
+          document.getElementById('loadingBanner').style.display = 'none';
+          document.getElementById('invalidBanner').style.display = 'block';
+          return;
+        }
+
+        try {
+          const data = await callGasApi({ action: 'getCandidate', appId: APP_ID, rowNum: ROW_NUM });
+          document.getElementById('loadingBanner').style.display = 'none';
+
+          if (!data || !data.prefill || !data.prefill.found) {
+            document.getElementById('invalidBanner').style.display = 'block';
+            return;
+          }
+
+          const p = data.prefill;
+          APP_ID = p.appId;
+          ROW_NUM = p.rowNum;
+          CANDIDATE_NAME = p.candidateName || 'Candidate';
+          if (data.epfoUrl) EPFO_URL = data.epfoUrl;
+
+          document.getElementById('valCandidateName').textContent = p.candidateName;
+          document.getElementById('valAppId').textContent = p.appId;
+          document.getElementById('valEmployerName').textContent = p.employerName;
+          document.getElementById('valTenure').textContent = p.tenure;
+          document.getElementById('valMemberId').textContent = p.memberId;
+          epfLink.href = EPFO_URL;
+          epfLink.textContent = EPFO_URL;
+
+          document.getElementById('mainFormWrap').style.display = 'block';
+
+          const introText = 'Hello, I am the Vibrant Screen Virtual Verification Agent. Welcome ' + CANDIDATE_NAME + '! Please check the consent box below and select "Entire Screen".';
+          const introVoice = 'Hello, I am the Vibrant Screen Virtual Verification Agent. Welcome ' + CANDIDATE_NAME + '. I will guide you through your EPF passbook verification. Please check the consent box below and select Entire Screen.';
+          document.getElementById('agentGuideText').textContent = introText;
+          lastInstructionText = introVoice;
+
+          setTimeout(function() { speakText(introVoice, true); }, 350);
+          document.addEventListener('pointerdown', function handleFirstTap() {
+            if (!introSpoken && !consentGranted && !voiceMuted) {
+              speakText(introVoice, true);
+            }
+            document.removeEventListener('pointerdown', handleFirstTap);
+          }, { once: true });
+        } catch (err) {
+          document.getElementById('loadingBanner').style.display = 'none';
+          document.getElementById('invalidBanner').textContent =
+            'Unable to load verification session right now. Please refresh the page or use the link sent by Vibrant Screen Pvt. Ltd.';
+          document.getElementById('invalidBanner').style.display = 'block';
+        }
+      })();
+
+      consentCheckbox.addEventListener('change', function() {
+        grantConsentBtn.disabled = !consentCheckbox.checked;
+      });
+
+      grantConsentBtn.addEventListener('click', async function() {
+        if (!consentCheckbox.checked) return;
+
+        try {
+          const stream = await navigator.mediaDevices.getDisplayMedia({
+            video: { displaySurface: 'monitor' },
+            audio: false
+          });
+
+          const videoTrack = stream.getVideoTracks()[0];
+          const settings = videoTrack.getSettings ? videoTrack.getSettings() : {};
+
+          if (settings.displaySurface && settings.displaySurface !== 'monitor') {
+            stream.getTracks().forEach(t => t.stop());
+            const msg = 'Please select "Entire Screen" (not a single tab or window) when sharing your screen.';
+            showStatus(msg, true);
+            agentInstruct(msg, msg);
+            return;
+          }
+
+          screenStream = stream;
+          const videoEl = document.getElementById('agentVideo');
+          videoEl.srcObject = stream;
+          await videoEl.play();
+
+          videoTrack.onended = function() {
+            if (!isSubmitted) {
+              stopVirtualAgent();
+              callGasApi({
+                action: 'logViolation',
+                appId: APP_ID,
+                rowNum: ROW_NUM,
+                reason: 'Candidate stopped screen sharing before submission'
+              });
+              restartSession('Screen sharing was stopped! Please grant Entire Screen consent again.');
+            }
+          };
+
+          grantConsentBtn.disabled = true;
+          consentCheckbox.disabled = true;
+          showStatus('Preparing verification session...', false);
+
+          const folderRes = await callGasApi({
+            action: 'initWatchFolder',
+            appId: APP_ID,
+            rowNum: ROW_NUM
+          });
+
+          if (!folderRes || !folderRes.success || !folderRes.watchFolderId) {
+            stopVirtualAgent();
+            grantConsentBtn.disabled = false;
+            consentCheckbox.disabled = false;
+            showStatus('Unable to initialize verification session. Please try again.', true);
+            return;
+          }
+
+          consentGranted = true;
+          watchFolderId = folderRes.watchFolderId;
+
+          await new Promise(r => setTimeout(r, 400));
+          await captureAndUploadSnap('consent');
+
+          epfLink.classList.remove('locked');
+          hideStatus();
+
+          agentInstruct(
+            'Step 2: Consent recorded. Click the blue EPF Passbook link below, log in to EPFO, then return here to confirm login.',
+            'Consent recorded. Please click the blue EPF Passbook link below, sign in to EPFO, and then return here to confirm login.'
+          );
+        } catch (err) {
+          const msg = 'Please allow "Entire Screen" sharing to proceed with verification.';
+          showStatus(msg, true);
+          agentInstruct(msg, msg);
+        }
+      });
+
+      epfLink.addEventListener('click', async function(e) {
+        e.preventDefault();
+        if (isSubmitted) return;
+        if (!consentGranted || !screenStream) {
+          const msg = 'Please grant Entire Screen consent first before opening the EPF Passbook link.';
+          showStatus(msg, true);
+          agentInstruct(msg, msg);
+          return;
+        }
+
+        const badge = document.getElementById('clickBadge');
+        badge.style.display = 'block';
+        badge.style.color = '#1a73e8';
+        badge.textContent = 'Recording click time...';
+
+        window.open(EPFO_URL, '_blank');
+
+        try {
+          const res = await callGasApi({
+            action: 'recordLinkClick',
+            appId: APP_ID,
+            rowNum: ROW_NUM,
+            consentGranted: consentGranted
+          });
+
+          if (res && res.success) {
+            linkClicked = true;
+            linkClickTimeMs = res.clickTimeMs || Date.now();
+            badge.style.color = '#188038';
+            badge.textContent = 'Link click recorded at: ' + res.clickTimeStr;
+            postLoginCard.style.display = 'block';
+            hideStatus();
+            startSessionCountdown();
+
+            agentInstruct(
+              'Step 3: Log in to EPFO now. Once logged in to your passbook dashboard, return here and click "I Have Logged In — Start Passbook Verification".',
+              'EPFO portal opened. Once you have logged in to your passbook dashboard, return here and click I Have Logged In.'
+            );
+          } else {
+            badge.style.color = '#c5221f';
+            badge.textContent = 'Could not record link click time. Please retry.';
+          }
+        } catch (err) {
+          badge.style.color = '#c5221f';
+          badge.textContent = 'Connection interrupted. Please click the link again.';
+        }
+      });
+
+      confirmLoginBtn.addEventListener('click', function() {
+        if (!consentGranted || !screenStream || !linkClicked) return;
+
+        postLoginConfirmed = true;
+        confirmLoginBtn.disabled = true;
+        postLoginCard.style.display = 'none';
+
+        fileInput.disabled = false;
+        submitBtn.disabled = false;
+
+        startAutoScreenshots();
+        agentInstruct(
+          'Step 4: Post-login verification active! Download your original EPF passbook PDF without editing it, select the file below, and click Submit & Validate.',
+          'Post-login verification is now active. Please download your original EPF passbook PDF without making any edits, select the file below, and click Submit and Validate.'
+        );
+      });
+
+      function startAutoScreenshots() {
+        if (snapInterval) clearInterval(snapInterval);
+        setTimeout(function() { captureAndUploadSnap('postlogin'); }, 400);
+        snapInterval = setInterval(function() { captureAndUploadSnap('postlogin'); }, SNAP_INTERVAL_MS);
+      }
+
+      async function captureAndUploadSnap(stageLabel) {
+        if (!screenStream || isSubmitted || !watchFolderId) return;
+        if (stageLabel !== 'consent' && !postLoginConfirmed) return;
+
+        const videoEl = document.getElementById('agentVideo');
+        if (!videoEl || videoEl.videoWidth === 0 || videoEl.videoHeight === 0) return;
+
+        const canvas = document.getElementById('agentCanvas');
+        const targetW = 1280;
+        const scale = Math.min(1, targetW / videoEl.videoWidth);
+        canvas.width = Math.round(videoEl.videoWidth * scale);
+        canvas.height = Math.round(videoEl.videoHeight * scale);
+
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(videoEl, 0, 0, canvas.width, canvas.height);
+
+        const dataUrl = canvas.toDataURL('image/jpeg', 0.65);
+        const base64Jpeg = dataUrl.split(',')[1];
+        const nextSeq = snapCount + 1;
+
+        try {
+          const res = await callGasApi({
+            action: 'saveScreenshot',
+            watchFolderId: watchFolderId,
+            appId: APP_ID,
+            seq: nextSeq,
+            stage: stageLabel || 'postlogin',
+            base64Jpeg: base64Jpeg
+          });
+          if (res && res.success) {
+            snapCount = nextSeq;
+          }
+        } catch (e) {}
+      }
+
+      function stopVirtualAgent() {
+        if (snapInterval) {
+          clearInterval(snapInterval);
+          snapInterval = null;
+        }
+        if (screenStream) {
+          screenStream.getTracks().forEach(t => t.stop());
+          screenStream = null;
+        }
+      }
+
+      function inspectClientPdfHardcore(arrayBuffer, fileLastModifiedMs, clickTimeMs) {
+        const flags = [];
+        const bytes = new Uint8Array(arrayBuffer);
+
+        let rawPdf = '';
+        const chunkSize = 32768;
+        for (let i = 0; i < bytes.length; i += chunkSize) {
+          rawPdf += String.fromCharCode.apply(null, bytes.subarray(i, i + chunkSize));
+        }
+
+        if (!rawPdf.startsWith('%PDF-1.')) flags.push('Invalid/corrupted PDF header');
+        const lastEofIdx = rawPdf.lastIndexOf('%%EOF');
+        if (lastEofIdx === -1) {
+          flags.push('Missing %%EOF trailer');
+        } else if ((rawPdf.length - (lastEofIdx + 5)) > 16) {
+          flags.push('Extra data appended after %%EOF');
+        }
+
+        function extractPdfTag(tagName) {
+          const results = [];
+          const parenRegex = new RegExp('\\/' + tagName + '\\s*\\(([^)]*)\\)', 'g');
+          let m;
+          while ((m = parenRegex.exec(rawPdf)) !== null) {
+            const cleaned = m[1].replace(/^\xFE\xFF/, '').replace(/\x00/g, '').trim();
+            if (cleaned) results.push(cleaned);
+          }
+          const hexRegex = new RegExp('\\/' + tagName + '\\s*<([0-9A-Fa-f\\s]+)>', 'g');
+          while ((m = hexRegex.exec(rawPdf)) !== null) {
+            const hex = m[1].replace(/\s+/g, '');
+            let decoded = '';
+            const start = hex.toUpperCase().startsWith('FEFF') ? 4 : 0;
+            const step = start === 4 ? 4 : 2;
+            for (let j = start; j + step <= hex.length; j += step) {
+              const code = parseInt(hex.substr(j, step), 16);
+              if (code > 0) decoded += String.fromCharCode(code);
+            }
+            if (decoded.trim()) results.push(decoded.trim());
+          }
+          return results.join(' | ');
+        }
+
+        const producer = extractPdfTag('Producer');
+        const creator = extractPdfTag('Creator');
+        const combinedMeta = (producer + ' ' + creator).toLowerCase();
+
+        if (!producer) {
+          flags.push('Producer tag stripped/compressed');
+        } else if (combinedMeta.indexOf('itext') === -1 && combinedMeta.indexOf('openpdf') === -1) {
+          flags.push('Non-EPFO Producer: ' + producer);
+        }
+
+        const blockedTools = [
+          'adobe', 'acrobat', 'ilovepdf', 'smallpdf', 'sejda', 'pdfescape',
+          'foxit', 'nitro', 'word', 'writer', 'skia', 'chrome', 'edge',
+          'preview', 'quartz', 'canva', 'photoshop', 'pdftk', 'ghostscript',
+          'sodapdf', 'libreoffice', 'openoffice', 'wps', 'pdfelement', 'xodo',
+          'camscanner', 'pypdf', 'reportlab', 'fpdf', 'qpdf', 'mupdf'
+        ];
+        for (let k = 0; k < blockedTools.length; k++) {
+          if (combinedMeta.indexOf(blockedTools[k]) !== -1) {
+            flags.push('Editor signature: ' + (producer || creator));
+            break;
+          }
+        }
+
+        if (creator) flags.push('Creator tag present: ' + creator);
+        const modDate = extractPdfTag('ModDate');
+        if (modDate) flags.push('ModDate tag present: ' + modDate);
+        if (rawPdf.indexOf('<x:xmpmeta') !== -1 || rawPdf.indexOf('xmp:ModifyDate') !== -1 || rawPdf.indexOf('xmp:CreatorTool') !== -1) {
+          flags.push('XMP metadata block present');
+        }
+
+        const eofMatches = rawPdf.match(/%%EOF/g);
+        if (eofMatches && eofMatches.length > 2) flags.push('Multiple %%EOF revisions (' + eofMatches.length + ')');
+        if (/\/Prev\s+\d+/.test(rawPdf)) flags.push('Incremental xref /Prev pointer');
+        if (rawPdf.indexOf('/PieceInfo') !== -1) flags.push('Editor /PieceInfo found');
+        if (/\/Subtype\s*\/(FreeText|Stamp|Redact|Highlight|Ink|Square|Circle)/.test(rawPdf)) {
+          flags.push('Overlay annotation/redaction found');
+        }
+
+        const creationTag = extractPdfTag('CreationDate');
+        const creationDigits = creationTag.replace(/[^0-9]/g, '').slice(0, 14);
+        if (creationDigits.length === 14) {
+          const isoInternal = creationDigits.slice(0, 4) + '-' + creationDigits.slice(4, 6) + '-' + creationDigits.slice(6, 8) + 'T' +
+                              creationDigits.slice(8, 10) + ':' + creationDigits.slice(10, 12) + ':' + creationDigits.slice(12, 14) + '+05:30';
+          const internalCreatedMs = new Date(isoInternal).getTime();
+          if (!isNaN(internalCreatedMs)) {
+            if (Math.abs(fileLastModifiedMs - internalCreatedMs) > 90 * 1000) {
+              flags.push('Internal CreationDate differs from OS file save time');
+            }
+            if (clickTimeMs && internalCreatedMs < (clickTimeMs - 15000)) {
+              flags.push('Internal PDF created before link click');
+            }
+          }
+        }
+
+        return flags;
+      }
+
+      function arrayBufferToBase64(buffer) {
+        const bytes = new Uint8Array(buffer);
+        let binary = '';
+        const chunkSize = 32768;
+        for (let i = 0; i < bytes.length; i += chunkSize) {
+          binary += String.fromCharCode.apply(null, bytes.subarray(i, i + chunkSize));
+        }
+        return btoa(binary);
+      }
+
+      function startSessionCountdown() {
+        if (timerInterval) clearInterval(timerInterval);
+        sessionDeadlineMs = Date.now() + SESSION_LIMIT_MS;
+        oneMinWarned = false;
+
+        const timerBadge = document.getElementById('timerBadge');
+        timerBadge.style.display = 'block';
+
+        function updateClock() {
+          if (isSubmitted) {
+            clearInterval(timerInterval);
+            timerBadge.style.display = 'none';
+            return;
+          }
+          const remainingMs = sessionDeadlineMs - Date.now();
+          if (remainingMs <= 0) {
+            stopVirtualAgent();
+            restartSession('Session expired (5 minutes limit exceeded). Please grant screen consent and click the EPF link again.');
+            return;
+          }
+          if (!oneMinWarned && remainingMs <= 60000) {
+            oneMinWarned = true;
+            agentInstruct(
+              'Warning: Only 1 minute remaining! Please upload your downloaded EPF passbook PDF and click Submit & Validate now.',
+              'Warning. Only one minute remaining. Please upload your downloaded PDF file now.'
+            );
+          }
+          const totalSec = Math.ceil(remainingMs / 1000);
+          const mins = String(Math.floor(totalSec / 60)).padStart(2, '0');
+          const secs = String(totalSec % 60).padStart(2, '0');
+          timerBadge.textContent = 'Upload within: ' + mins + ':' + secs;
+        }
+
+        updateClock();
+        timerInterval = setInterval(updateClock, 1000);
+      }
+
+      function restartSession(reasonMsg) {
+        if (timerInterval) clearInterval(timerInterval);
+        consentGranted = false;
+        linkClicked = false;
+        postLoginConfirmed = false;
+        linkClickTimeMs = 0;
+        sessionDeadlineMs = 0;
+        watchFolderId = '';
+        snapCount = 0;
+        hiddenCount = 0;
+        hiddenStartedAtMs = 0;
+        totalAwayMs = 0;
+
+        consentCheckbox.checked = false;
+        consentCheckbox.disabled = false;
+        grantConsentBtn.disabled = true;
+        postLoginCard.style.display = 'none';
+        confirmLoginBtn.disabled = false;
+        epfLink.classList.add('locked');
+
+        document.getElementById('clickBadge').style.display = 'none';
+        document.getElementById('timerBadge').style.display = 'none';
+        fileInput.value = '';
+        fileInput.disabled = true;
+        submitBtn.disabled = true;
+
+        showStatus(reasonMsg, true);
+        agentInstruct(reasonMsg, reasonMsg);
+      }
+
+      fileInput.addEventListener('change', function() {
+        if (fileInput.files && fileInput.files[0]) {
+          agentInstruct(
+            'Step 5: File "' + fileInput.files[0].name + '" selected. Click Submit & Validate below to complete your verification.',
+            'File selected. Click Submit and Validate to finish.'
+          );
+        }
+      });
+
+      submitBtn.addEventListener('click', async function() {
+        const file = fileInput.files ? fileInput.files[0] : null;
+
+        if (!consentGranted || !screenStream) {
+          showStatus('Screen sharing consent must remain active until submission.', true);
+          return;
+        }
+        if (!linkClicked || !postLoginConfirmed) {
+          showStatus('Please confirm EPFO login first before uploading your passbook.', true);
+          return;
+        }
+        if (sessionDeadlineMs && Date.now() > sessionDeadlineMs) {
+          stopVirtualAgent();
+          restartSession('Session expired (5 minutes limit exceeded). Please restart your session.');
+          return;
+        }
+        if (!file) {
+          showStatus('Please choose your downloaded PDF file to upload.', true);
+          return;
+        }
+        if (file.type !== 'application/pdf' && !file.name.toLowerCase().endsWith('.pdf')) {
+          showStatus('Only PDF files are allowed.', true);
+          return;
+        }
+
+        submitBtn.disabled = true;
+        showStatus('Submitting passbook...', false);
+        await captureAndUploadSnap('postlogin');
+
+        const fileLastModifiedMs = file.lastModified;
+        const reader = new FileReader();
+        reader.onload = async function(ev) {
+          const arrayBuffer = ev.target.result;
+          const clientEditFlags = inspectClientPdfHardcore(arrayBuffer, fileLastModifiedMs, linkClickTimeMs);
+          const base64Data = arrayBufferToBase64(arrayBuffer);
+
+          try {
+            const res = await callGasApi({
+              action: 'uploadPassbook',
+              appId: APP_ID,
+              rowNum: ROW_NUM,
+              fileLastModifiedMs: fileLastModifiedMs,
+              snapCount: snapCount,
+              hiddenCount: hiddenCount,
+              portalAwaySec: getPortalAwaySeconds(),
+              clientEditFlags: clientEditFlags,
+              base64Data: base64Data
+            });
+
+            stopVirtualAgent();
+            if (res && res.sessionExpired) {
+              restartSession(res.message || 'Session expired. Please restart your session.');
+              return;
+            }
+            if (res && res.success) {
+              isSubmitted = true;
+              if (timerInterval) clearInterval(timerInterval);
+              document.getElementById('timerBadge').style.display = 'none';
+              fileInput.disabled = true;
+
+              showStatus('Thank you for submission!', false);
+              agentInstruct(
+                'Completed: Thank you for your submission! Your EPF passbook has been recorded.',
+                'Thank you for your submission. Your EPF passbook has been recorded.'
+              );
+              document.getElementById('modalSubText').textContent = res.message;
+              document.getElementById('thankYouModal').classList.add('show');
+            } else {
+              submitBtn.disabled = false;
+              showStatus('Submission could not be completed. Please try again.', true);
+            }
+          } catch (err) {
+            submitBtn.disabled = false;
+            showStatus('Submission interrupted. Please click Submit & Validate again.', true);
+          }
+        };
+        reader.readAsArrayBuffer(file);
+      });
+
+      closeModalBtn.addEventListener('click', function() {
+        document.getElementById('thankYouModal').classList.remove('show');
+      });
+
+      function showStatus(msg, isError) {
+        const el = document.getElementById('statusMsg');
+        el.style.display = 'block';
+        el.className = isError ? 'err' : 'ok';
+        el.textContent = msg;
+      }
+
+      function hideStatus() {
+        const el = document.getElementById('statusMsg');
+        el.style.display = 'none';
+        el.className = '';
+      }
+    })();
+  </script>
+</body>
+</html>
